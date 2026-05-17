@@ -1,0 +1,39 @@
+# Model weights & checkpoints
+models/
+outputs/checkpoint-*/
+outputs/adapter_model.safetensors
+outputs/adapter_config.json
+outputs/tensorboard/
+
+# Data
+data/
+*.parquet
+*.npy
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+
+# Packages
+packages/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude
+.claude/
+
+# Docs (superpowers internal)
+docs/
